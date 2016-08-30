@@ -5,9 +5,9 @@ Unicorn Investors are considering making an investment in a new form of transpor
  
 In order to help Unicorn Ventures in their decision, forecast the traffic on JetRail for the next 7 months. You are provided with traffic data of JetRail since inception in the test file.
 
-### Data Source: https://datahack.analyticsvidhya.com/contest/mini-datahack/
-### Evaluation Metric:
-### Root Mean Squre Error (RMSE) is the evaluation metric for this contest
+Data Source: https://datahack.analyticsvidhya.com/contest/mini-datahack/
+Evaluation Metric:
+Root Mean Squre Error (RMSE) is the evaluation metric for this contest
  
 ## Reading Time Series Data
 
